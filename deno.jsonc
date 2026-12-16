@@ -1,0 +1,10 @@
+{
+  // Deno is used only as a linter for this project (the package builds with
+  // tsc and runs on Bun/Node). `npm run check` runs `deno lint` with the
+  // recommended rule set and no exclusions.
+  "lint": {
+    "rules": {
+      "tags": ["recommended"],
+    },
+  },
+}
