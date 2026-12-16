@@ -2,6 +2,8 @@
 
 Build reactive terminal interfaces with [Hydro.js](https://www.npmjs.com/package/hydro-js) signals and [OpenTUI](https://github.com/anomalyco/opentui).
 
+[Try the interactive browser demo on CodePen](https://codepen.io/editor/FabianK/pen/01a27dc6-287c-7419-8bc0-72214a6fd457).
+
 - Fine-grained bindings update terminal text and properties without a virtual DOM.
 - Built-in inputs, overlays, data viewers, and charts.
 - Animations, springs, presence transitions, and reduced-motion support.
