@@ -1,16 +1,16 @@
 {
   "name": "hydro-tui",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Reactive terminal UI framework for Hydro.js, with motion and transitions.",
   "license": "MIT",
   "author": "Fabian Klingenberg",
-  "homepage": "https://github.com/Krutsch/hydroInk#readme",
+  "homepage": "https://github.com/Krutsch/hydro-tui#readme",
   "bugs": {
-    "url": "https://github.com/Krutsch/hydroInk/issues"
+    "url": "https://github.com/Krutsch/hydro-tui/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Krutsch/hydroInk.git"
+    "url": "git+https://github.com/Krutsch/hydro-tui.git"
   },
   "keywords": [
     "terminal",
